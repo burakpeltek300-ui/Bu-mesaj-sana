@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Bir Mesajım Var! ✨</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #fceaf0 0%, #f9d5e5 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+        #message-container {
+            padding: 50px;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            max-width: 85%;
+            border: 2px solid #f9d5e5;
+        }
+        h1 {
+            color: #d63384;
+            font-size: 1.8rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .heart {
+            color: #ff4d6d;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="message-container">
+    <div class="heart">❤</div>
+    <h1 id="random-text">Mesajın hazırlanıyor...</h1>
+</div>
+
+<script>
+    const mesajlar = [
+        "Bugün çok güzelsin!",
+        "Dünya seninle aydınlanıyor.",
+        "Gülüşün bir çok şeyi değiştirebilir.",
+        "Seninle tanışmak harika bir şans.",
+        "Bugün harika şeyler başaracaksın.",
+        "Kendine inan, çünkü ben sana inanıyorum.",
+        "İyi ki varsın!",
+        "Günün, kalbin kadar güzel geçsin.",
+        "Sen her şeyin en iyisini hak ediyorsun.",
+        "Küçük bir gülümseme her şeyi değiştirebilir; bugün o gülümseme sen ol.",
+        "Senin enerjin çevrendeki herkesi mutlu ediyor.",
+        "Hayat, senin gibi özel insanlarla çok daha anlamlı.",
+        "Başaracağına olan inancım tam, sen sadece devam et.",
+        "Bugün kendin için güzel bir şey yapmayı unutma.",
+        "Varlığın, bu dünyadaki en güzel hediyelerden biri.",
+        "Unutma, sen eşsizsin!",
+        "Zorluklar seni yıldırmasın, içindeki ışık her şeyi aşar.",
+        "Bugün senin günün olsun! ✨",
+        "Seninle geçen her an çok kıymetli.",
+        "Dünyaya renk katan o güzel kalbin hiç yorulmasın.",
+        "Başarı seninle olsun, çünkü sen bunu hak ediyorsun.",
+        "Seni düşünen birileri olduğunu unutma, her zaman değerlisin.",
+        "Gözlerindeki ışık hiç sönmesin, her günün bir öncekinden parlak olsun.",
+        "Kendine güven, senin başaramayacağın hiçbir şey yok.",
+        "Sen, anlatılamayacak kadar özelsin."
+    ];
+
+    const rastgeleIndex = Math.floor(Math.random() * mesajlar.length);
+    const secilenMesaj = mesajlar[rastgeleIndex];
+    document.getElementById("random-text").innerText = secilenMesaj;
+</script>
+
+</body>
+</html>
